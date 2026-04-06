@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>واجب الفلسفة - شعب علمية - منصة نوفل</title>
+    <style>
+        :root {
+            --bg-color: #f4f6f9;
+            --paper-color: #ffffff;
+            --primary-color: #2c3e50;
+            --accent-color: #e67e22;
+            --text-color: #333333;
+            --border-color: #dcdde1;
+        }
+
+        body {
+            font-family: 'Times New Roman', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .tabs {
+            margin-bottom: 20px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .tab-btn {
+            background-color: #ecf0f1;
+            color: var(--primary-color);
+            border: 2px solid var(--border-color);
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .tab-btn.active {
+            background-color: var(--accent-color);
+            color: white;
+            border-color: var(--accent-color);
+        }
+
+        .tab-btn:hover:not(.active) {
+            background-color: #bdc3c7;
+        }
+
+        .assignment-paper {
+            background-color: var(--paper-color);
+            width: 100%;
+            max-width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            box-sizing: border-box;
+            line-height: 1.8;
+            display: none;
+            border-top: 5px solid var(--accent-color);
+        }
+
+        .assignment-paper.active { display: block; }
+
+        .header {
+            text-align: center;
+            border-bottom: 3px double var(--primary-color);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .header h1, .header h2, .header h3 { margin: 5px 0; color: var(--primary-color); }
+        .header h1 { color: var(--accent-color); }
+
+        .question-box {
+            background-color: #fff3e0;
+            border: 2px solid var(--accent-color);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .question-box h3 {
+            color: #d35400;
+            margin-top: 0;
+            text-decoration: underline;
+        }
+
+        .question-text {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .methodology-guide {
+            background-color: #f8f9fa;
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .methodology-guide h3 { 
+            color: var(--primary-color); 
+            margin-top: 0; 
+            border-bottom: 2px solid var(--primary-color); 
+            padding-bottom: 5px;
+        }
+        
+        .step-title {
+            font-weight: bold;
+            color: #2980b9;
+            margin-top: 15px;
+            font-size: 1.1em;
+            display: block;
+        }
+
+        .student-task {
+            color: #555;
+            margin-right: 20px;
+            font-style: italic;
+        }
+
+        @media print {
+            body { background-color: white; padding: 0; }
+            .tabs { display: none; }
+            .assignment-paper { box-shadow: none; border-top: none; width: 100%; max-width: none; margin: 0; padding: 0; display: none; }
+            .assignment-paper.active { display: block; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('tab1', this)">📝 نص الواجب</button>
+        <button class="tab-btn" onclick="switchTab('tab2', this)">⚖️ دليل منهجية الجدل</button>
+        <button class="tab-btn" onclick="switchTab('tab3', this)">🛡️ دليل منهجية الاستقصاء</button>
+        <button class="tab-btn" onclick="window.print()" style="background-color: #27ae60; color: white; border-color: #27ae60;">🖨️ طباعة ورقة العمل</button>
+    </div>
+
+    <div id="tab1" class="assignment-paper active">
+        <div class="header">
+            <h3>منصة نوفل التعليمية</h3>
+            <h2>واجب مادة الفلسفة (للشعب العلمية)</h2>
+            <h1>موضوع فلسفة العلوم: البيولوجيا</h1>
+        </div>
+
+        <p style="font-size: 1.2em; text-align: center; font-weight: bold;">عزيزي الطالب، للتدرب الجيد على مقالات البكالوريا، يُطلب منك معالجة موضوع البيولوجيا بالطريقتين التاليتين:</p>
+
+        <div class="question-box">
+            <h3>المطلوب الأول (بالطريقة الجدلية)</h3>
+            <p class="question-text">قيل: "إن المادة الحية تستعصي على المنهج التجريبي نظراً لتعقيدها."<br>هل تتفق مع هذا القول؟ حلل وناقش مبيناً إمكانية التجريب في البيولوجيا.</p>
+        </div>
+
+        <div class="question-box">
+            <h3>المطلوب الثاني (بطريقة الاستقصاء بالوضع)</h3>
+            <p class="question-text">أثبت بالبرهان صحة الأطروحة القائلة: <br>"إن البيولوجيا علم تجريبي شأنه شأن الفيزياء."</p>
+        </div>
+        
+        <p style="text-align: center; color: #7f8c8d;">(استعن بالأدلة المنهجية المرفقة في الصفحات التالية لتنظيم أفكارك قبل كتابة المقالة).</p>
+    </div>
+
+    <div id="tab2" class="assignment-paper">
+        <div class="header">
+            <h2>دليل كتابة المقالة الجدلية</h2>
+            <h1>خطوات محددة لتنظيم إجابتك</h1>
+        </div>
+
+        <div class="methodology-guide">
+            <h3>المحطة الأولى: طرح المشكلة (المقدمة)</h3>
+            <span class="step-title">1. التمهيد:</span>
+            <div class="student-task">اكتب مدخلاً عاماً حول العلم والمنهج التجريبي المطبق على المادة الجامدة.</div>
+            <span class="step-title">2. العناد الفكري (إبراز التناقض):</span>
+            <div class="student-task">أشر إلى الجدل القائم حول تطبيق هذا المنهج على المادة الحية (بين من يرى وجود عوائق، ومن يرى إمكانية تجاوزها).</div>
+            <span class="step-title">3. طرح الإشكالية:</span>
+            <div class="student-task">صُغ سؤالاً دقيقاً ومفتوحاً يعبر عن التناقض (هل المادة الحية عائق أمام التجريب أم يمكن دراستها تجريبياً؟).</div>
+        </div>
+
+        <div class="methodology-guide">
+            <h3>المحطة الثانية: محاولة حل المشكلة (العرض)</h3>
+            <span class="step-title">1. الموقف الأول (الأطروحة):</span>
+            <div class="student-task">اعرض رأي الفلاسفة الذين يقرون بصعوبة واستحالة التجريب (مثل كوفييه). اذكر العوائق: طبيعية (التعقيد، الفردية)، وعوائق أخلاقية/دينية.</div>
+            <span class="step-title">2. نقد الموقف الأول:</span>
+            <div class="student-task">بين نقاط ضعف هذا الرأي (أن هذه العوائق كانت مجرد صعوبات تقنية وتاريخية تم تجاوزها).</div>
+            <span class="step-title">3. الموقف الثاني (نقيض الأطروحة):</span>
+            <div class="student-task">اعرض رأي المؤيدين للتجريب (مثل كلود برنار). اذكر حججهم حول الحتمية الفيزيوكيميائية وخطوات المنهج.</div>
+            <span class="step-title">4. نقد الموقف الثاني:</span>
+            <div class="student-task">وضح أن المبالغة في مساواة الكائن الحي بالجامد خطأ، لأن الكائن الحي يمتلك غاية وروحاً.</div>
+            <span class="step-title">5. التركيب:</span>
+            <div class="student-task">حاول التوفيق بين الرأيين (يمكن التجريب ولكن مع تكييف المنهج ليناسب طبيعة الكائن الحي).</div>
+        </div>
+
+        <div class="methodology-guide">
+            <h3>المحطة الثالثة: حل المشكلة (الخاتمة)</h3>
+            <span class="step-title">استنتاج نهائي:</span>
+            <div class="student-task">أجب عن السؤال المطروح في المقدمة، مؤكداً أن البيولوجيا أصبحت علماً تجريبياً قائماً بذاته مع احترام خصوصية المادة الحية.</div>
+        </div>
+    </div>
+
+    <div id="tab3" class="assignment-paper">
+        <div class="header">
+            <h2>دليل كتابة مقالة الاستقصاء بالوضع</h2>
+            <h1>كيف تدافع عن أطروحة وتثبت صحتها؟</h1>
+        </div>
+
+        <div class="methodology-guide">
+            <h3>المحطة الأولى: طرح المشكلة (المقدمة)</h3>
+            <span class="step-title">1. التمهيد والفكرة الشائعة:</span>
+            <div class="student-task">ابدأ بتمهيد حول الموضوع، ثم اذكر الفكرة الخاطئة المنتشرة (الاعتقاد بوجود عوائق تمنع التجريب على الكائن الحي).</div>
+            <span class="step-title">2. نقيضها (الأطروحة المراد الدفاع عنها):</span>
+            <div class="student-task">اطرح الفكرة الصحيحة التي طُلب منك إثباتها (إمكانية التجريب وأن البيولوجيا علم دقيق).</div>
+            <span class="step-title">3. التساؤل:</span>
+            <div class="student-task">اطرح السؤال الموجه للدفاع (كيف يمكن إثبات صحة هذه الأطروحة؟ وما هي الحجج التي تبررها؟).</div>
+        </div>
+
+        <div class="methodology-guide">
+            <h3>المحطة الثانية: محاولة حل المشكلة (العرض)</h3>
+            <span class="step-title">1. عرض منطق الأطروحة:</span>
+            <div class="student-task">اشرح الأطروحة المطلوبة بتفصيل. استعن برأي "كلود برنار" حول خطوات المنهج التجريبي في البيولوجيا.</div>
+            <span class="step-title">2. تدعيم الأطروحة بحجج شخصية:</span>
+            <div class="student-task">هاتِ أمثلة من الواقع وتطور العلم الحديث (إنجازات الطب، الهندسة الوراثية، الأشعة، التحاليل) لتثبت أن التجريب ممكن وناجح.</div>
+            <span class="step-title">3. عرض موقف الخصوم ونقده:</span>
+            <div class="student-task">اذكر باختصار رأي القائلين بوجود عوائق (المذهب الحيوي)، ثم قم بإسقاط وتفنيد هذا الرأي بقوة (بين أنه يعرقل تطور العلم).</div>
+        </div>
+
+        <div class="methodology-guide">
+            <h3>المحطة الثالثة: حل المشكلة (الخاتمة)</h3>
+            <span class="step-title">التأكيد على صحة الأطروحة:</span>
+            <div class="student-task">استنتج في الأخير أن الأطروحة التي قمت بالدفاع عنها (البيولوجيا علم تجريبي) هي أطروحة صحيحة، قابلة للدفاع، والأخذ بها أمر ضروري ومشروع.</div>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tabId, btnElement) {
+            document.querySelectorAll('.assignment-paper').forEach(paper => {
+                paper.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById(tabId).classList.add('active');
+            btnElement.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
